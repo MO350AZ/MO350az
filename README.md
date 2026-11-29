@@ -12,8 +12,8 @@
 
 ### 👨‍💻 About Me
 - 🎓 Studying **Mechatronics Engineering**, with a hands-on focus on troubleshooting, electronics, and hardware tinkering.
-- 🤖 Using **AI-Assisted Development** to build automation scripts, debug issues, and turn practical ideas into working tools.
-- 🌍 Focused on **Arabic Localization & RTL Support** in open-source apps, games, and manga reading ecosystems.
+- 🌍 Focused on **Arabic Localization & RTL/BiDi Support** in open-source apps, games, and manga reading ecosystems.
+- 🤖 Combining **automation scripting & AI-assisted workflows** to debug issues and turn practical ideas into working tools.
 - 🧠 Experimenting with **Local LLMs** (Ollama, LM Studio) to build automated Arabic translation pipelines.
 
 ---
@@ -22,13 +22,18 @@
 
 | Project | Role | What I Did |
 | :--- | :--- | :--- |
-| **[extensions-no-nsfw](https://github.com/MO350AZ/extensions-no-nsfw)** | `Maintainer` | Automated, NSFW-filtered Mihon/Tachimanga extension repo synced every 30 minutes with Keiyoushi. |
-| **[CyberEngineTweaks](https://github.com/MO350AZ/CyberEngineTweaks)** | `Contributor` | Added Arabic Right-to-Left (RTL) text rendering support using `NotoSansArabic`. |
-| **xianscan-rust & Keiyoushi** | `Contributor` | Contributed Arabic language support PRs, bug reports, and source debugging for manga extensions. |
+| **[extensions-no-nsfw](https://github.com/MO350AZ/extensions-no-nsfw)** | `Maintainer` | Automated, NSFW-filtered Mihon/Tachimanga extension repo auto-synced every 30 minutes with Keiyoushi. |
+| **[CyberEngineTweaks](https://github.com/maximegmd/CyberEngineTweaks/pull/1059)** | `Contributor` | Built a C++ `TextProcessor` pipeline (`fribidi` + `NotoSansArabic`) for Arabic RTL/BiDi rendering across ImGui, console, and bindings *(PR #1059 — under review)*. |
+| **[xianscan-rust](https://github.com/ArbenApura/xianscan-rust) & [Keiyoushi](https://github.com/keiyoushi/extensions-source)** | `Contributor` | Contributed Arabic language support PRs, bug reports, and source debugging for manga extensions and translation tools. |
 
 ---
 
 ### 🛠️ Tools & Environment
+
+**Languages & Scripting**
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
 **Workflow & AI**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
